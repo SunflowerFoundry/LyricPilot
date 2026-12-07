@@ -56,6 +56,6 @@ start	end	text
 - 歌词和音频不上传。没有麦克风权限、分析追踪或远程脚本；外观和位置设置保存在本机。
 - DistroKid 播放进度适配仅在其歌词同步页面启用，读取播放器时间与状态，不读取账号或付款信息。
 
-维护代码请参阅[开发说明](https://github.com/SolarZumi/LyricPilot/blob/main/DEVELOPING.md)。
+维护代码请参阅[开发说明](https://github.com/SunflowerFoundry/LyricPilot/blob/main/DEVELOPING.md)。
 
 界面图标的第三方声明见 [THIRD_PARTY_NOTICES.md](extension/THIRD_PARTY_NOTICES.md)。
